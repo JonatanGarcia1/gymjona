@@ -1,0 +1,410 @@
+[
+  {
+    "id": "r1",
+    "nombre": "Rutina Fullbody Principiante",
+    "descripcion": "Rutina completa de cuerpo entero ideal para principiantes",
+    "nivel": "Principiante",
+    "duracion": 45,
+    "gruposMusculares": ["Pecho", "Espalda", "Piernas", "Brazos"],
+    "ejercicios": [
+      {
+        "nombre": "Press de Banca con Mancuernas",
+        "series": 3,
+        "repeticiones": "10-12",
+        "descanso": "60s",
+        "equipo": "Mancuernas"
+      },
+      {
+        "nombre": "Remo con Mancuerna",
+        "series": 3,
+        "repeticiones": "10-12",
+        "descanso": "60s",
+        "equipo": "Mancuernas"
+      },
+      {
+        "nombre": "Sentadillas",
+        "series": 3,
+        "repeticiones": "12-15",
+        "descanso": "90s",
+        "equipo": "Peso corporal"
+      },
+      {
+        "nombre": "Curl de Bíceps",
+        "series": 3,
+        "repeticiones": "12-15",
+        "descanso": "45s",
+        "equipo": "Mancuernas"
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "nombre": "Hipertrofia de Pecho",
+    "descripcion": "Rutina enfocada en el desarrollo del pecho",
+    "nivel": "Intermedio",
+    "duracion": 60,
+    "gruposMusculares": ["Pecho"],
+    "ejercicios": [
+      {
+        "nombre": "Press de Banca con Barra",
+        "series": 4,
+        "repeticiones": "8-10",
+        "descanso": "120s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Press Inclinado con Mancuernas",
+        "series": 4,
+        "repeticiones": "10-12",
+        "descanso": "90s",
+        "equipo": "Mancuernas"
+      },
+      {
+        "nombre": "Aperturas con Mancuernas",
+        "series": 3,
+        "repeticiones": "12-15",
+        "descanso": "60s",
+        "equipo": "Mancuernas"
+      },
+      {
+        "nombre": "Fondos en Paralelas",
+        "series": 3,
+        "repeticiones": "8-12",
+        "descanso": "90s",
+        "equipo": "Paralelas"
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "nombre": "Espalda y Bíceps",
+    "descripcion": "Rutina combinada de espalda y bíceps",
+    "nivel": "Intermedio",
+    "duracion": 70,
+    "gruposMusculares": ["Espalda", "Brazos"],
+    "ejercicios": [
+      {
+        "nombre": "Dominadas",
+        "series": 4,
+        "repeticiones": "6-10",
+        "descanso": "120s",
+        "equipo": "Barra de dominadas"
+      },
+      {
+        "nombre": "Remo con Barra",
+        "series": 4,
+        "repeticiones": "8-10",
+        "descanso": "90s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Jalón al Pecho",
+        "series": 3,
+        "repeticiones": "10-12",
+        "descanso": "75s",
+        "equipo": "Máquina"
+      },
+      {
+        "nombre": "Curl con Barra Z",
+        "series": 3,
+        "repeticiones": "10-12",
+        "descanso": "60s",
+        "equipo": "Barra Z"
+      },
+      {
+        "nombre": "Curl Martillo",
+        "series": 3,
+        "repeticiones": "12-15",
+        "descanso": "45s",
+        "equipo": "Mancuernas"
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "nombre": "Piernas Completo",
+    "descripcion": "Rutina completa de tren inferior",
+    "nivel": "Intermedio",
+    "duracion": 75,
+    "gruposMusculares": ["Piernas"],
+    "ejercicios": [
+      {
+        "nombre": "Sentadilla con Barra",
+        "series": 5,
+        "repeticiones": "6-8",
+        "descanso": "180s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Prensa de Piernas",
+        "series": 4,
+        "repeticiones": "10-12",
+        "descanso": "120s",
+        "equipo": "Máquina"
+      },
+      {
+        "nombre": "Peso Muerto Rumano",
+        "series": 4,
+        "repeticiones": "8-10",
+        "descanso": "120s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Extensiones de Cuádriceps",
+        "series": 3,
+        "repeticiones": "12-15",
+        "descanso": "60s",
+        "equipo": "Máquina"
+      },
+      {
+        "nombre": "Curl Femoral",
+        "series": 3,
+        "repeticiones": "12-15",
+        "descanso": "60s",
+        "equipo": "Máquina"
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "nombre": "Hombros y Abdomen",
+    "descripcion": "Rutina de desarrollo de hombros con trabajo abdominal",
+    "nivel": "Intermedio",
+    "duracion": 60,
+    "gruposMusculares": ["Hombros", "Abdomen"],
+    "ejercicios": [
+      {
+        "nombre": "Press Militar con Barra",
+        "series": 4,
+        "repeticiones": "8-10",
+        "descanso": "120s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Elevaciones Laterales",
+        "series": 4,
+        "repeticiones": "12-15",
+        "descanso": "60s",
+        "equipo": "Mancuernas"
+      },
+      {
+        "nombre": "Elevaciones Frontales",
+        "series": 3,
+        "repeticiones": "12-15",
+        "descanso": "60s",
+        "equipo": "Mancuernas"
+      },
+      {
+        "nombre": "Pájaros",
+        "series": 3,
+        "repeticiones": "15-20",
+        "descanso": "45s",
+        "equipo": "Mancuernas"
+      },
+      {
+        "nombre": "Plancha",
+        "series": 3,
+        "repeticiones": "60s",
+        "descanso": "60s",
+        "equipo": "Peso corporal"
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "nombre": "HIIT Cardio",
+    "descripcion": "Entrenamiento de alta intensidad por intervalos",
+    "nivel": "Todos",
+    "duracion": 30,
+    "gruposMusculares": ["Cardio"],
+    "ejercicios": [
+      {
+        "nombre": "Burpees",
+        "series": 4,
+        "repeticiones": "30s trabajo / 30s descanso",
+        "descanso": "30s",
+        "equipo": "Peso corporal"
+      },
+      {
+        "nombre": "Mountain Climbers",
+        "series": 4,
+        "repeticiones": "30s trabajo / 30s descanso",
+        "descanso": "30s",
+        "equipo": "Peso corporal"
+      },
+      {
+        "nombre": "Jumping Jacks",
+        "series": 4,
+        "repeticiones": "30s trabajo / 30s descanso",
+        "descanso": "30s",
+        "equipo": "Peso corporal"
+      },
+      {
+        "nombre": "High Knees",
+        "series": 4,
+        "repeticiones": "30s trabajo / 30s descanso",
+        "descanso": "30s",
+        "equipo": "Peso corporal"
+      }
+    ]
+  },
+  {
+    "id": "r7",
+    "nombre": "Fuerza Powerlifting",
+    "descripcion": "Rutina de fuerza enfocada en los 3 grandes",
+    "nivel": "Avanzado",
+    "duracion": 90,
+    "gruposMusculares": ["Pecho", "Espalda", "Piernas"],
+    "ejercicios": [
+      {
+        "nombre": "Sentadilla Pesada",
+        "series": 5,
+        "repeticiones": "3-5",
+        "descanso": "240s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Press de Banca Pesado",
+        "series": 5,
+        "repeticiones": "3-5",
+        "descanso": "240s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Peso Muerto",
+        "series": 5,
+        "repeticiones": "3-5",
+        "descanso": "240s",
+        "equipo": "Barra"
+      }
+    ]
+  },
+  {
+    "id": "r8",
+    "nombre": "Upper Body Push",
+    "descripcion": "Rutina de empuje para tren superior",
+    "nivel": "Avanzado",
+    "duracion": 75,
+    "gruposMusculares": ["Pecho", "Hombros", "Tríceps"],
+    "ejercicios": [
+      {
+        "nombre": "Press de Banca",
+        "series": 5,
+        "repeticiones": "6-8",
+        "descanso": "150s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Press Militar",
+        "series": 4,
+        "repeticiones": "8-10",
+        "descanso": "120s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Press Inclinado",
+        "series": 3,
+        "repeticiones": "10-12",
+        "descanso": "90s",
+        "equipo": "Mancuernas"
+      },
+      {
+        "nombre": "Fondos en Paralelas",
+        "series": 3,
+        "repeticiones": "10-12",
+        "descanso": "90s",
+        "equipo": "Paralelas"
+      },
+      {
+        "nombre": "Press Francés",
+        "series": 3,
+        "repeticiones": "12-15",
+        "descanso": "60s",
+        "equipo": "Barra Z"
+      }
+    ]
+  },
+  {
+    "id": "r9",
+    "nombre": "Upper Body Pull",
+    "descripcion": "Rutina de tracción para tren superior",
+    "nivel": "Avanzado",
+    "duracion": 75,
+    "gruposMusculares": ["Espalda", "Bíceps"],
+    "ejercicios": [
+      {
+        "nombre": "Peso Muerto",
+        "series": 4,
+        "repeticiones": "6-8",
+        "descanso": "180s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Dominadas Lastradas",
+        "series": 4,
+        "repeticiones": "6-8",
+        "descanso": "150s",
+        "equipo": "Barra de dominadas"
+      },
+      {
+        "nombre": "Remo con Barra",
+        "series": 4,
+        "repeticiones": "8-10",
+        "descanso": "120s",
+        "equipo": "Barra"
+      },
+      {
+        "nombre": "Remo en Polea",
+        "series": 3,
+        "repeticiones": "10-12",
+        "descanso": "90s",
+        "equipo": "Máquina"
+      },
+      {
+        "nombre": "Curl con Barra",
+        "series": 3,
+        "repeticiones": "10-12",
+        "descanso": "60s",
+        "equipo": "Barra"
+      }
+    ]
+  },
+  {
+    "id": "r10",
+    "nombre": "Movilidad y Estiramiento",
+    "descripcion": "Sesión de movilidad y flexibilidad",
+    "nivel": "Todos",
+    "duracion": 30,
+    "gruposMusculares": ["Todo el cuerpo"],
+    "ejercicios": [
+      {
+        "nombre": "Estiramiento de Isquios",
+        "series": 3,
+        "repeticiones": "30s cada pierna",
+        "descanso": "15s",
+        "equipo": "Peso corporal"
+      },
+      {
+        "nombre": "Movilidad de Cadera",
+        "series": 3,
+        "repeticiones": "10 cada lado",
+        "descanso": "30s",
+        "equipo": "Peso corporal"
+      },
+      {
+        "nombre": "Estiramiento de Hombros",
+        "series": 3,
+        "repeticiones": "30s cada brazo",
+        "descanso": "15s",
+        "equipo": "Peso corporal"
+      },
+      {
+        "nombre": "Cat-Cow",
+        "series": 3,
+        "repeticiones": "10 repeticiones",
+        "descanso": "30s",
+        "equipo": "Peso corporal"
+      }
+    ]
+  }
+]

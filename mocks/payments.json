@@ -1,0 +1,133 @@
+[
+  {
+    "id": "p1",
+    "clienteId": "1",
+    "clienteNombre": "Carlos Rodríguez",
+    "monto": 59.99,
+    "concepto": "Mensualidad Premium - Enero 2024",
+    "fecha": "2024-01-15",
+    "fechaVencimiento": "2024-02-15",
+    "estado": "pagado",
+    "metodoPago": "Tarjeta"
+  },
+  {
+    "id": "p2",
+    "clienteId": "2",
+    "clienteNombre": "María García",
+    "monto": 29.99,
+    "concepto": "Mensualidad Básica - Febrero 2024",
+    "fecha": "2024-02-01",
+    "fechaVencimiento": "2024-03-01",
+    "estado": "pagado",
+    "metodoPago": "Efectivo"
+  },
+  {
+    "id": "p3",
+    "clienteId": "3",
+    "clienteNombre": "Juan Martínez",
+    "monto": 59.99,
+    "concepto": "Mensualidad Premium - Marzo 2024",
+    "fecha": "2024-03-01",
+    "fechaVencimiento": "2024-04-01",
+    "estado": "pagado",
+    "metodoPago": "Transferencia"
+  },
+  {
+    "id": "p4",
+    "clienteId": "4",
+    "clienteNombre": "Ana López",
+    "monto": 44.99,
+    "concepto": "Mensualidad Intermedia - Marzo 2024",
+    "fecha": "2024-03-10",
+    "fechaVencimiento": "2024-04-10",
+    "estado": "pendiente",
+    "metodoPago": ""
+  },
+  {
+    "id": "p5",
+    "clienteId": "5",
+    "clienteNombre": "Pedro Sánchez",
+    "monto": 59.99,
+    "concepto": "Mensualidad Premium - Enero 2024",
+    "fecha": "2024-01-05",
+    "fechaVencimiento": "2024-02-05",
+    "estado": "pagado",
+    "metodoPago": "Tarjeta"
+  },
+  {
+    "id": "p6",
+    "clienteId": "6",
+    "clienteNombre": "Laura Fernández",
+    "monto": 29.99,
+    "concepto": "Mensualidad Básica - Febrero 2024",
+    "fecha": "2024-02-20",
+    "fechaVencimiento": "2024-03-20",
+    "estado": "pagado",
+    "metodoPago": "Efectivo"
+  },
+  {
+    "id": "p7",
+    "clienteId": "1",
+    "clienteNombre": "Carlos Rodríguez",
+    "monto": 59.99,
+    "concepto": "Mensualidad Premium - Febrero 2024",
+    "fecha": "2024-02-15",
+    "fechaVencimiento": "2024-03-15",
+    "estado": "pagado",
+    "metodoPago": "Tarjeta"
+  },
+  {
+    "id": "p8",
+    "clienteId": "2",
+    "clienteNombre": "María García",
+    "monto": 29.99,
+    "concepto": "Mensualidad Básica - Marzo 2024",
+    "fecha": "2024-03-01",
+    "fechaVencimiento": "2024-04-01",
+    "estado": "vencido",
+    "metodoPago": ""
+  },
+  {
+    "id": "p9",
+    "clienteId": "3",
+    "clienteNombre": "Juan Martínez",
+    "monto": 59.99,
+    "concepto": "Mensualidad Premium - Abril 2024",
+    "fecha": "2024-04-01",
+    "fechaVencimiento": "2024-05-01",
+    "estado": "pendiente",
+    "metodoPago": ""
+  },
+  {
+    "id": "p10",
+    "clienteId": "5",
+    "clienteNombre": "Pedro Sánchez",
+    "monto": 59.99,
+    "concepto": "Mensualidad Premium - Febrero 2024",
+    "fecha": "2024-02-05",
+    "fechaVencimiento": "2024-03-05",
+    "estado": "pagado",
+    "metodoPago": "Tarjeta"
+  },
+  {
+    "id": "p11",
+    "clienteId": "6",
+    "clienteNombre": "Laura Fernández",
+    "monto": 29.99,
+    "concepto": "Mensualidad Básica - Marzo 2024",
+    "fecha": "2024-03-20",
+    "fechaVencimiento": "2024-04-20",
+    "estado": "pendiente",
+    "metodoPago": ""
+  },
+  {
+    "id": "p12",
+    "clienteNombre": "Laura Fernández",
+    "monto": 15.00,
+    "concepto": "Clase de Spinning Adicional",
+    "fecha": "2024-03-25",
+    "fechaVencimiento": "2024-03-25",
+    "estado": "pagado",
+    "metodoPago": "Efectivo"
+  }
+]

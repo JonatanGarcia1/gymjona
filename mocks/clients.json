@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "nombre": "Carlos Rodríguez",
+    "email": "carlos.rodriguez@email.com",
+    "telefono": "+34 612 345 678",
+    "fechaInicio": "2024-01-15",
+    "plan": "Premium",
+    "estado": "activo",
+    "notas": "Objetivo: Aumento de masa muscular"
+  },
+  {
+    "id": "2",
+    "nombre": "María García",
+    "email": "maria.garcia@email.com",
+    "telefono": "+34 623 456 789",
+    "fechaInicio": "2024-02-01",
+    "plan": "Básico",
+    "estado": "activo",
+    "notas": "Principiante, enfoque en cardio"
+  },
+  {
+    "id": "3",
+    "nombre": "Juan Martínez",
+    "email": "juan.martinez@email.com",
+    "telefono": "+34 634 567 890",
+    "fechaInicio": "2023-11-20",
+    "plan": "Premium",
+    "estado": "activo",
+    "notas": "Entrenamiento de fuerza avanzado"
+  },
+  {
+    "id": "4",
+    "nombre": "Ana López",
+    "email": "ana.lopez@email.com",
+    "telefono": "+34 645 678 901",
+    "fechaInicio": "2024-03-10",
+    "plan": "Intermedio",
+    "estado": "inactivo",
+    "notas": "Lesión en rodilla, recuperación"
+  },
+  {
+    "id": "5",
+    "nombre": "Pedro Sánchez",
+    "email": "pedro.sanchez@email.com",
+    "telefono": "+34 656 789 012",
+    "fechaInicio": "2024-01-05",
+    "plan": "Premium",
+    "estado": "activo",
+    "notas": "Competidor de CrossFit"
+  },
+  {
+    "id": "6",
+    "nombre": "Laura Fernández",
+    "email": "laura.fernandez@email.com",
+    "telefono": "+34 667 890 123",
+    "fechaInicio": "2024-02-20",
+    "plan": "Básico",
+    "estado": "activo",
+    "notas": "Pérdida de peso y tonificación"
+  }
+]
